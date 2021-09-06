@@ -1,9 +1,13 @@
 ## Welcome to the antiddos wiki!
 
 # If you have issue with any error try:
+
 Install ipset: $ sudo apt install ipset 
+
 Install wget: $ sudo apt install wget
+
 Install iptables: $ sudo apt install iptables
+
 
 Installation
 1. Download script_antistresser.sh 
